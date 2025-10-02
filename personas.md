@@ -1,4 +1,4 @@
-![alt](url)# Personas
+# Personas
 
 ![](!!!image_filename.png!!!)
 
